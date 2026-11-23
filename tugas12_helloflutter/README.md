@@ -1,6 +1,6 @@
 # Tugas 12 - Hello World Flutter
 
-!(a)[/skrinsut.png]
+<img src="./skrinsut.png" width=200>
 
 implementasi Flutter menggunakan stateless widget. Saat dijalankan menampilkan halaman `Scaffold` berisi text `Hello World` di bagian tengah layar.
 
